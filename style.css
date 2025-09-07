@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main.container {
+    max-width: 1200px;
+    /* margin shortand */
+    margin: 0 auto; 
+    padding: 1rem;
+}
+
+#products #product-title {
+    color: #DB4444;
+    margin-bottom: 1rem;
+
+    display: flex;
+    align-items: center;
+}
+
+#products #product-title::before {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 40px;
+    margin-right: 1rem;
+    border-radius: 4px;
+
+    background-color: #DB4444;
+}
+
+#products #wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#products #explore-product {
+    /* display: inline-block; */
+}
