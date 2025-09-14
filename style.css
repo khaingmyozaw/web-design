@@ -97,3 +97,47 @@
 .me-2 {
     margin-right: .8rem;
 }
+
+.mb-1 {
+    margin-bottom: .4rem;
+}
+
+.mb-2 {
+    margin-bottom: .8rem;
+}
+
+.p-1 {
+    padding: .4rem;
+}
+
+.p-2 {
+    padding: .8rem;
+}
+
+.position-relative {
+    position: relative;
+}
+
+.position-absolute {
+    position: absolute;
+}
+
+.end-0 {
+    right: 0;
+}
+
+.top-0 {
+    top: 0;
+}
+
+.d-block {
+    display: block;
+}
+
+.d-inline {
+    display: inline;
+}
+
+.d-inline-block {
+    display: inline-block;
+}
