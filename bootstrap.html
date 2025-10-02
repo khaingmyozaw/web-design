@@ -7,35 +7,40 @@
     <title>Bootstrap</title>
 
     <link rel="stylesheet" href="/bootstrap/bootstrap.min.css">
+    <style>
+        ._bg-gray {
+            background-color: #F5F5F5;
+        }
+    </style>
 </head>
 
 <body>
-    <div class="container-fluid">
+    <section class="container-fluid">
         <div class="container">
+            <h3 class="text-danger">Our Products</h3>
             <div class="row">
-                <div class="col-3 bg-danger">
-                    <div class="card" style="width: 18rem;">
-                        <img src="images/card.png" class="card-img-top object-fit-contain" alt="..." height="160px">
-                        <div class="card-body">
-                            <h5 class="card-title">Card title</h5>
-                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
-                                of the card’s content.</p>
-                            <a href="#" class="btn btn-primary">Go somewhere</a>
-                        </div>
+                <div class="col-12 col-md-6">
+                    <h1 class="h1">Explore Our Products</h1>
+                </div>
+                <div class="col-12 col-md-6 position-relative">
+                    <div class="position-absolute end-0">
+                        <button class="btn p-3 me-3 rounded-circle _bg-gray">
+                            <i data-feather="arrow-left"></i>
+                        </button>
+                        <button class="btn p-3 rounded-circle _bg-gray">
+                            <i data-feather="arrow-right"></i>
+                        </button>
                     </div>
-                </div>
-                <div class="col-3 bg-primary">
-                    Hello
-                </div>
-                <div class="col-3 bg-secondary">
-                    Hello
-                </div>
-                <div class="col-3 bg-warning">
-                    Hello
                 </div>
             </div>
         </div>
-    </div>
+    </section>
+
+    <script src="feathericon/feather.min.js"></script>
+    <script>
+        feather.replace();
+    </script>
+
 </body>
 
 </html>
